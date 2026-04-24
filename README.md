@@ -88,3 +88,5 @@ The test suite validates layer precedence, CoW behavior, whiteouts, merged direc
 
 - Intended as an educational/minimal UnionFS implementation, not a production filesystem.
 - For troubleshooting, run in foreground with FUSE debug options (for example: `-f -d`).
+## Authors
+Sujoy Sen, Ishaan Sinha, Tahir Shafiq, Ishika Raj
